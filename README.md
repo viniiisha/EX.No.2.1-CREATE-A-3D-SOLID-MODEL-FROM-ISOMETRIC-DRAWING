@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date: 5/11/26
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -12,65 +12,21 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1. Create a New Sketch: Open Autodesk Fusion 360, select the XY plane, click on Create Sketch, and draw the rectangular base using the Rectangle tool, specifying the overall length of 100 mm and the required width of 60 mm according to the engineering drawing. 
+2. Apply Dimensions: Use the Sketch Dimension (D) tool to specify the horizontal dimension of 100 mm, vertical dimension of 60 mm, and the required positioning dimensions of 50 mm and 30 mm to accurately locate the centre of the circular feature. 
+3. Create the Circular Profile: Select the Circle tool and draw a central circle with a diameter of 50 mm, position it at the specified centre, and apply the required dimensions to maintain accuracy. 
+4. Draw the Upper Rectangular Profile: Use the Rectangle tool to create the raised rectangular portion on the top surface, following the given front and top views, and apply the required dimensions of 50 mm and 30 mm wherever necessary. 
+5. Apply Radius and Fillet: Select the Sketch Fillet tool and apply the specified radius of 41.08 mm to the required curved portion, ensuring smooth connections between the circular and rectangular profiles. 
+6. Create the Required Holes: Use the Rectangle and Circle tools to draw the square-shaped and circular openings on the base, position them according to the engineering drawing, and apply the required dimensions.
+7. Trim Unwanted Lines: Select the Trim tool (T) and carefully remove unnecessary overlapping lines, extra sketch segments, and unwanted circular portions to obtain a clean and properly connected sketch profile. 
+8. Extrude the Base: Finish the sketch, select the rectangular base profile, choose the Extrude command (E), and provide the required thickness of 20 mm to create the main three-dimensional rectangular body. 
+9. Extrude the Circular Portion: Select the central circular profile on the top surface and use the Extrude command to create the raised cylindrical portion, maintaining the diameter of 50 mm and the required height according to the drawing. 
+10.Final Inspection and Save: Inspect the completed 3D model using the Isometric view, verify the overall dimensions of 100 mm, 60 mm, 68.72 mm, and 20 mm, check the circular diameter and radius, and save the final design. 
 
-   Select Sketch > Create Sketch.
-
- ### STEP-2:  Select the Sketch Plane
-
-   Select the Front (XZ) Plane
-
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
-
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+
+<img width="1007" height="707" alt="image" src="https://github.com/user-attachments/assets/50497314-4864-4bec-8134-8e09d7985077" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
